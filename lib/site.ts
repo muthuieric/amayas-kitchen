@@ -26,7 +26,7 @@ export const siteConfig = {
   language: "en-KE",
 
   description:
-    "Authentic Swahili cuisine in Kilimani, Nairobi. Dine in, book a table, or order a variety of Swahili dishes via Uber Eats, Bolt Food and Glovo.",
+    "Craving authentic Swahili cuisine in Kilimani? Enjoy fresh Biryani, Pilau, Kaimati, and Mahamri at Titan Complex, Chaka Road. Dine in, takeaway & delivery.",
 
   keywords: [
     "Swahili restaurant Nairobi",
@@ -84,7 +84,7 @@ export const siteConfig = {
 
   social: {
     instagram: "https://www.instagram.com/amayas.swahilikitchen/",
-    facebook: "https://www.facebook.com/p/Amayas-Swahili-Kitchen-61565742148330/",
+    facebook: "https://www.facebook.com/Amayas-Swahili-Kitchen-61565742148330",
     tiktok: "https://www.tiktok.com/@amayas.swahilikitchen",
     x: "https://x.com/amayaswahilikitchen",
     linkedin: "https://www.linkedin.com/company/amayas-swahili-kitchen",

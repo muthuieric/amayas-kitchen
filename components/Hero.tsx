@@ -22,12 +22,13 @@ export function Hero() {
         </span>
 
         <h1 className="mt-4 max-w-2xl font-display text-3xl font-black tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.15]">
-          Authentic Swahili Flavors in the Heart of Kilimani
+          Authentic Swahili Restaurant in Kilimani, Nairobi
         </h1>
 
         <p className="mt-3.5 max-w-lg text-sm leading-relaxed text-gray-200 sm:text-base md:text-lg">
-          A variety of authentic Swahili dishes, made fresh daily. Dine in with
-          us or order via Uber Eats, Bolt Food and Glovo.
+          Authentic Swahili food Nairobi loves — fresh Biryani, Pilau and
+          authentic Swahili dishes made daily. Dine in with us or order via
+          Uber Eats, Bolt Food and Glovo.
         </p>
 
         <div className="mt-7 flex w-full flex-col sm:w-auto sm:flex-row sm:items-center gap-3">        

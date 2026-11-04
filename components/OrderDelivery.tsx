@@ -22,7 +22,7 @@ export function OrderDelivery() {
             Two Ways to Enjoy Amayas
           </span>
           <h2 className="mt-2 font-display text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">
-            Dine in or get it delivered
+            Dine in or get authentic Swahili food Nairobi delivered
           </h2>
           <p className="mt-3 text-sm text-slate-600 sm:text-base" data-speakable>
             Eat with us in Kilimani, or have your Swahili favourites delivered hot to
@@ -39,7 +39,7 @@ export function OrderDelivery() {
                 <Store size={22} />
               </span>
               <div>
-                <h3 className="font-display text-lg font-black text-slate-900">Dine In &amp; Takeaway</h3>
+                <h3 className="font-display text-lg font-black text-slate-900">Dine In &amp; Takeaway — authentic Swahili dishes</h3>
                 <p className="text-xs text-slate-500">Titan Complex, Chaka Road, Kilimani</p>
               </div>
             </div>
@@ -73,7 +73,7 @@ export function OrderDelivery() {
               </span>
               <div>
                 <h3 className="font-display text-lg font-black text-slate-900">
-                  Delivered to Your Door
+                  Delivered to Your Door — Biryani, Pilau & more
                 </h3>
                 <p className="text-xs text-slate-500">Order on your favourite app</p>
               </div>
@@ -89,11 +89,10 @@ export function OrderDelivery() {
                     className="group flex h-full flex-col justify-between rounded-xl border border-gray-200 bg-gray-50/60 p-4 transition-all hover:border-orange-300 hover:bg-white hover:shadow-sm"
                   >
                     <span className="flex items-center justify-between">
-                      <span
-                        aria-hidden="true"
-                        className="grid h-8 w-8 place-items-center rounded-lg text-sm font-black text-white"
-                        style={{ backgroundColor: partner.color }}
-                      >
+                    <span
+                      aria-hidden="true"
+                      className={`grid h-8 w-8 place-items-center rounded-lg text-sm font-black text-white bg-[${partner.color}]`}
+                    >
                         {partner.name.charAt(0)}
                       </span>
                       <ArrowUpRight

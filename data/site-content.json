@@ -23,12 +23,20 @@
   ],
   "faqs": [
     {
+      "question": "Where are you located?",
+      "answer": "We are at Titan Complex, Chaka Road, Kilimani, Nairobi. Look for us on Chaka Road — just off the main Kilimani road. We&apos;re open for dine-in and takeaway daily."
+    },
+    {
       "question": "Do you offer catering for events?",
       "answer": "Yes, we do! We offer catering services for corporate events, parties, and family gatherings, with a variety of Swahili dishes. Please contact us on WhatsApp at least a week in advance to discuss your requirements."
     },
     {
       "question": "How does delivery work?",
       "answer": "We don't run our own delivery. For delivery to your door, order through our partners Uber Eats, Bolt Food or Glovo (links on our Contact page). Prefer takeaway? Message us on WhatsApp and we'll have your order ready for pickup."
+    },
+    {
+      "question": "What are your operating hours?",
+      "answer": "We are open daily from 7:00 AM to 9:30 PM, including weekends. Kitchen closes 30 minutes before closing time and the last delivery order is 15 minutes before closing."
     },
     {
       "question": "Are there vegetarian/vegan options available?",

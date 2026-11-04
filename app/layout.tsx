@@ -17,7 +17,7 @@ import { OG_IMAGE } from "@/lib/metadata";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Authentic Swahili Food in Kilimani, Nairobi`,
+    default: `${siteConfig.name} | Authentic Swahili Restaurant in Kilimani`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,

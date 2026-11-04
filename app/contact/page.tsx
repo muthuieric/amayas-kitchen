@@ -67,11 +67,7 @@ export default function ContactPage() {
               className="group relative block aspect-[4/3] w-full overflow-hidden bg-secondary sm:aspect-[16/10]"
             >
               <div
-                className="absolute inset-0"
-                style={{
-                  backgroundImage:
-                    "radial-gradient(circle at 30% 40%, oklch(0.85 0.06 65) 0, transparent 55%), radial-gradient(circle at 75% 65%, oklch(0.88 0.05 145) 0, transparent 50%), linear-gradient(135deg, oklch(0.96 0.01 75), oklch(0.92 0.02 90))",
-                }}
+                className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,_oklch(0.85_0.06_65)_0,_transparent_55%),_radial-gradient(circle_at_75%_65%_,_oklch(0.88_0.05_145)_0,_transparent_50%),_linear-gradient(135deg,_oklch(0.96_0.01_75),_oklch(0.92_0.02_90))]"
               />
               <svg
                 aria-hidden="true"
