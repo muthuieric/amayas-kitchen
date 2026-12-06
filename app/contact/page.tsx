@@ -50,7 +50,7 @@ export default function ContactPage() {
             Come say hello
           </h1>
           <p className="mx-auto mt-2.5 max-w-xl text-sm sm:text-base text-muted-foreground">
-            Dine in, take away, or order for delivery - we're always a call away.
+            Dine in, take away, or order for delivery - we&apos;re always a call away.
           </p>
         </div>
       </section>

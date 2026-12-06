@@ -73,10 +73,12 @@ export function Chatbot() {
   // Focus input when opened
   useEffect(() => {
     if (isOpen) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setShowCallout(false);
-      setTimeout(() => {
+      const timer = setTimeout(() => {
         inputRef.current?.focus();
       }, 150);
+      return () => clearTimeout(timer);
     }
   }, [isOpen]);
 
@@ -96,7 +98,7 @@ export function Chatbot() {
     if (!query) return;
 
     const userMessage: Message = {
-      id: `user-${Date.now()}`,
+      id: `user-${crypto.randomUUID()}`,
       sender: "user",
       text: query,
       timestamp: formatTime(),
@@ -120,10 +122,10 @@ export function Chatbot() {
       const response: BotResponse = getChatbotResponse(query, cartSummary);
 
       const botMessage: Message = {
-        id: `bot-${Date.now()}`,
+        id: `bot-${crypto.randomUUID()}`,
         sender: "bot",
         text: response.text,
-        action: response.action as any,
+        action: response.action,
         actionLabel: response.actionLabel,
         suggestions: response.suggestions,
         timestamp: formatTime(),
@@ -137,7 +139,7 @@ export function Chatbot() {
   const handleResetChat = () => {
     setMessages([
       {
-        id: `reset-${Date.now()}`,
+        id: `reset-${crypto.randomUUID()}`,
         sender: "bot",
         text: "Conversation refreshed! How can I assist you today with Amayas restaurant details?",
         suggestions: INITIAL_SUGGESTIONS,

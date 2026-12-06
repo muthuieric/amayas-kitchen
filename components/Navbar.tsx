@@ -24,16 +24,19 @@ export function Navbar() {
 
   // Track mount to avoid hydration mismatch on active-link styling
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
   }, []);
 
   // Close mobile menu on route change
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMobileMenuOpen(false);
   }, [pathname]);
 
   // Lock body scroll when mobile menu is open
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (mobileMenuOpen) {
       document.body.style.overflow = "hidden";
     } else {

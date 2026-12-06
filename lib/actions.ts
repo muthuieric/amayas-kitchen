@@ -14,7 +14,10 @@ const loginSchema = z.object({
   password: z.string().min(1, "Password is required"),
 });
 
-export async function login(prevState: any, formData: FormData) {
+export async function login(
+  prevState: { message: string } | null,
+  formData: FormData
+) {
   const validatedFields = loginSchema.safeParse({
     password: formData.get("password"),
   });
@@ -39,10 +42,13 @@ export async function login(prevState: any, formData: FormData) {
 }
 
 const photoSchema = z.object({
-  image: z.any(),
+  image: z.instanceof(File),
 });
 
-export async function uploadPhoto(prevState: any, formData: FormData) {
+export async function uploadPhoto(
+  prevState: { message: string } | null,
+  formData: FormData
+) {
   const validatedFields = photoSchema.safeParse({
     image: formData.get("image"),
   });
@@ -66,7 +72,10 @@ const updatePasswordSchema = z.object({
   "new-password": z.string().min(1, "New password is required"),
 });
 
-export async function updatePassword(prevState: any, formData: FormData) {
+export async function updatePassword(
+  prevState: { message: string } | null,
+  formData: FormData
+) {
   const validatedFields = updatePasswordSchema.safeParse({
     "new-password": formData.get("new-password"),
   });

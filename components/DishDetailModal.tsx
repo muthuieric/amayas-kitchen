@@ -30,9 +30,13 @@ export function DishDetailModal({ product, onClose }: DishDetailModalProps) {
   // Reset state when a new product is selected
   useEffect(() => {
     if (product) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setQuantity(1);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setSelectedAddons([]);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setInstructions("");
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setAddedSuccess(false);
       document.body.style.overflow = "hidden";
     } else {

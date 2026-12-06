@@ -78,11 +78,11 @@ export default function AboutPage() {
             fresh ingredients, and traditional recipes passed down through generations.
           </p>
           <p>
-            Whether you're craving the savory taste of biryani, the aromatic allure of pilau, or
+            Whether you&apos;re craving the savory taste of biryani, the aromatic allure of pilau, or
             the sweet indulgence of mahamri, our dishes are crafted with love and care.
           </p>
           <p className="border-l-4 border-primary pl-4 py-1 font-display text-lg sm:text-xl font-bold italic text-foreground">
-            "Chakula ni upendo." Food is love. And we cook every plate like we're feeding our own
+            &ldquo;Chakula ni upendo.&rdquo; Food is love. And we cook every plate like we&apos;re feeding our own
             family.
           </p>
           <p>
