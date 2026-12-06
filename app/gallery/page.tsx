@@ -11,13 +11,26 @@ export const metadata = buildMetadata({
 });
 
 // All real photos served from /public (amaya-01.jpg … amaya-18.jpg).
-const PHOTOS = Array.from({ length: 18 }, (_, i) => {
-  const n = i + 1;
-  return {
-    src: `/amaya-${String(n).padStart(2, "0")}.jpg`,
-    alt: `Amayas Swahili Kitchen photo ${n}`,
-  };
-});
+const PHOTOS = [
+  { src: "/amaya-01.jpg", alt: "Beef pilau with kachumbari salad served at Amayas Swahili Kitchen Kilimani" },
+  { src: "/amaya-02.jpg", alt: "Chicken biryani with raita and fresh coriander garnish" },
+  { src: "/amaya-03.jpg", alt: "Mbuzi wet fry (goat stew) with ugali and sautéed greens" },
+  { src: "/amaya-04.jpg", alt: "Samaki wa kupaka (coconut fish curry) with lime and dhania" },
+  { src: "/amaya-05.jpg", alt: "Mshikaki beef skewers grilled over charcoal with pili pili sauce" },
+  { src: "/amaya-06.jpg", alt: "Chapati and mahamri (Swahili coconut donuts) with chai" },
+  { src: "/amaya-07.jpg", alt: "Amayas Swahili Kitchen dining area in Kilimani Nairobi interior" },
+  { src: "/amaya-08.jpg", alt: "Pilau rice close-up showing aromatic spices and tender meat" },
+  { src: "/amaya-09.jpg", alt: "Beef samosas with tamarind dipping sauce on wooden board" },
+  { src: "/amaya-10.jpg", alt: "Coconut bean stew (maharagwe ya nazi) with steamed rice" },
+  { src: "/amaya-11.jpg", alt: "Grilled whole tilapia with kachumbari and lime wedges" },
+  { src: "/amaya-12.jpg", alt: "Vegetable pilau with peas, carrots and potatoes - vegetarian option" },
+  { src: "/amaya-13.jpg", alt: "Kaimati (sweet dumplings) drizzled with sugar syrup" },
+  { src: "/amaya-14.jpg", alt: "Ugali served with sukuma wiki and beef stew traditional style" },
+  { src: "/amaya-15.jpg", alt: "Chicken tikka masala Swahili style with naan bread" },
+  { src: "/amaya-16.jpg", alt: "Fresh passion juice and tamarind cooler beverages" },
+  { src: "/amaya-17.jpg", alt: "Restaurant exterior at Titan Complex Chaka Road Kilimani signage" },
+  { src: "/amaya-18.jpg", alt: "Family dining at Amayas Swahili Kitchen sharing platters" },
+];
 
 export default function GalleryPage() {
   return (

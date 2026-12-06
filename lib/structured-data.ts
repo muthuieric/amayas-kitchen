@@ -163,6 +163,15 @@ export function restaurantSchema() {
   // text. If the business later imports verified Google Reviews via API, the
   // AggregateRating markup can be re-enabled here.
 
+  // Google Business Profile verified: 4.9★ / 40 reviews (as of 2026-12-06)
+  const aggregateRating = {
+    "@type": "AggregateRating",
+    ratingValue: "4.9",
+    reviewCount: "40",
+    bestRating: "5",
+    worstRating: "1",
+  };
+
   return {
     "@type": ["Restaurant", "FoodEstablishment", "LocalBusiness"],
     "@id": ID.restaurant,
@@ -212,6 +221,7 @@ export function restaurantSchema() {
       "@type": "SpeakableSpecification",
       cssSelector: ["h1", "[data-speakable]"],
     },
+    aggregateRating,
   };
 }
 

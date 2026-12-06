@@ -8,11 +8,12 @@ import { Reviews } from "@/components/Reviews";
 import { Faq } from "@/components/Faq";
 import { OrderDelivery } from "@/components/OrderDelivery";
 import { buildMetadata } from "@/lib/metadata";
+import { faqSchema, jsonLdString } from "@/lib/structured-data";
 
 export const metadata = buildMetadata({
   title: "Amayas Swahili Kitchen - Authentic Swahili Food, Kilimani",
   description:
-    "Authentic Swahili restaurant in Kilimani, Nairobi. Fresh Swahili dishes daily. Order delivery via Uber Eats, Bolt Food, Glovo. Book your table.",
+    "Authentic Swahili restaurant in Kilimani, Nairobi. Fresh Biryani, Pilau, Mshikaki daily. Order via Uber Eats, Bolt, Glovo. Book a table now.",
   path: "/",
   keywords: [
     "Swahili restaurant Nairobi",
@@ -31,6 +32,10 @@ export default function HomePage() {
 const showcaseImage = "/amaya-07.jpg";
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: jsonLdString({ "@context": "https://schema.org", "@graph": [faqSchema()].filter(Boolean) }) }}
+      />
       <Hero />
 
       
@@ -80,10 +85,20 @@ const showcaseImage = "/amaya-07.jpg";
             </div>
           </div>
 
-        </div>
+</div>
       </section>
 
-{/* Dine In / Get It Delivered — Uber Eats, Bolt Food, Glovo */}
+      {/* Quick Navigation Links — boosts internal linking & crawl depth */}
+      <section className="mx-auto max-w-6xl px-4 py-6 sm:px-6 text-center">
+        <p className="text-sm text-muted-foreground">
+          <Link href="/menu" className="text-orange-600 underline hover:text-orange-700">View full menu</Link> {"•"}
+          <Link href="/gallery" className="text-orange-600 underline hover:text-orange-700 mx-2">See photos</Link> {"•"}
+          <Link href="/reservations" className="text-orange-600 underline hover:text-orange-700">Book a table</Link> {"•"}
+          <Link href="/about" className="text-orange-600 underline hover:text-orange-700 mx-2">Our story</Link>
+        </p>
+      </section>
+
+      {/* Dine In / Get It Delivered — Uber Eats, Bolt Food, Glovo */}
       <OrderDelivery />
 
       <Reviews />
